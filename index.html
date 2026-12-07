@@ -6,46 +6,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="index, follow" />
 
-    <!-- Read and update content attributes accordingly  -->
-
     <meta
       name="description"
-      content="Welcome to my portfolio website. I am a front-end web developer and I specialize in creating user-friendly, responsive and accessible websites. Explore my projects, open-source work and contact me for any inquiries or collaborations."
+      content="Portfolio of Geetika Shaaran, a software engineer focused on data engineering: Snowflake data models, Airflow and dbt pipelines, and automation with Python, Azure and the Power Platform."
     />
 
     <!-- Google / Search Engine Tags -->
-<meta itemprop="name" content="Geetika Shaaran's Portfolio">
-<meta itemprop="description" content="Welcome to my portfolio website. I am a Software developer and I specialize in creating user-friendly, responsive and accessible websites. Explore my projects, open-source work and contact me for any inquiries or collaborations.">
+    <meta itemprop="name" content="Geetika Shaaran's Portfolio">
+    <meta itemprop="description" content="Software engineer focused on data engineering: Snowflake, dbt, Apache Airflow, Python and Azure.">
+    <meta itemprop="image" content="assets/images/sharing-card.png">
 
-<!-- Reference screenshot of updated site's header in place of content -->
-<meta itemprop="image" content="assets/images/sharing-card.png">
+    <!-- Facebook Meta Tags -->
+    <meta property="og:url" content="https://GeeSha05.github.io/geetika-portfolio/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Geetika Shaaran's Portfolio">
+    <meta property="og:description" content="Software engineer focused on data engineering: Snowflake, dbt, Apache Airflow, Python and Azure.">
+    <meta property="og:image" content="assets/images/sharing-card.png">
 
-<!-- Facebook Meta Tags -->
-<meta property="og:url" content="https://ossportfolio.netlify.app">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Geetika Shaaran's Portfolio">
-<meta property="og:description" content="Welcome to my portfolio website. I am a Software developer and I specialize in creating user-friendly, responsive and accessible websites. Explore my projects, open-source work and contact me for any inquiries or collaborations.">
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Geetika Shaaran's Portfolio">
+    <meta name="twitter:description" content="Software engineer focused on data engineering: Snowflake, dbt, Apache Airflow, Python and Azure.">
+    <meta name="twitter:image" content="assets/images/sharing-card.png">
 
-<!-- Reference screenshot of updated site's header in content -->
-<meta property="og:image" content="assets/images/sharing-card.png">
-
-<!-- Twitter Meta Tags -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Geetika Shaaran's Portfolio">
-<meta name="twitter:description" content="Welcome to my portfolio website. I am a Software developer and I specialize in creating user-friendly, responsive and accessible websites. Explore my projects, open-source work and contact me for any inquiries or collaborations.">
-
-<!-- Reference screenshot of updated site's header in content -->
-<meta name="twitter:image" content="assets/images/sharing-card.png">
-
-
-<!-- Update favicon href attribute with image of yourself -->
-    <link
-      rel="shortcut icon"
-      href="assets/images/favicon.png"
-      type="image/png"
-    />
-
-    <!-- Preloading fonts for better performance -->
+    <link rel="shortcut icon" href="assets/images/favicon.png" type="image/png" />
 
     <link
       rel="preload"
@@ -55,11 +39,10 @@
       crossorigin
     />
 
-    <link rel="stylesheet" href="style.css"  />
+    <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
 
-    <!-- Your name here -->
-    <title>Geetika Shaaran</title>
+    <title>Geetika Shaaran | Data Engineer</title>
   </head>
 
   <body>
@@ -73,7 +56,7 @@
 
       <div class="menu-btn-container">
         <div class="container">
-          <button type="button"  class="menu-btn">Menu</button>
+          <button type="button" class="menu-btn">Menu</button>
         </div>
       </div>
 
@@ -93,20 +76,18 @@
 
       <div class="container">
         <div class="header-textbox">
-          <!-- Replace with your name and job title -->
           <h1 class="h1">
             <span>Hi, I'm Geetika Shaaran</span>
-            <!-- <span>Developer</span> -->
           </h1>
 
-          <!-- Add a small introductory paragraph about yourself -->
           <p class="header-text">
-           Software Developer
+            Software Engineer &middot; Data Engineering<br />
+            I build Snowflake data models, Airflow &amp; dbt pipelines, and automated data workflows.
           </p>
 
           <div class="header-btns">
-            <!-- <a href="#contact" class="btn btn-cta">Hire me</a> -->
-            <!-- <a href="#work" class="btn btn-secondary">See my work</a> -->
+            <a href="#experience" class="btn btn-cta">See my work</a>
+            <a href="#contact" class="btn btn-secondary">Contact me</a>
           </div>
         </div>
       </div>
@@ -114,164 +95,211 @@
 
     <main>
 
+      <!-- About -->
       <section class="experience">
+        <div class="container">
           <h2 class="h2" id="about">About me</h2>
-            <div class="experience-box">
-              <div class="experience-textbox">
-                <p class="experience-text">
-                  I'm Geetika Shaaran, a software developer with experience in Python, Django, SQL and Laravel. 
-                  I’ve worked on scalable e-commerce platforms, integrated tools like Twilio and Zoom, and built machine learning models for finance and healthcare. 
-                  I enjoy solving real-world problems through automation, clean code, and data-driven solutions. 
-                  With strong foundations in backend systems and a passion for learning, I'm always eager to take on new challenges.
-                </p>
-              </div>
-              <div class="button-wrapper">
-                <a href="assets/resume/resume.pdf" target="_blank" class="curved-button">View Resume</a>
-              </div>
+          <div class="experience-box">
+            <div class="experience-textbox">
+              <p class="experience-text">
+                I'm Geetika Shaaran, a software engineer focused on data engineering. At Varite Inc, I design
+                Snowflake data models that support analytics for 5+ business teams, orchestrate dbt transformations
+                with Apache Airflow, and build data applications in Sigma for hiring and recruitment data.
+              </p>
+              <p class="experience-text">
+                I've cut dashboard query latency by 35% and Snowflake compute costs by 20% through clustering keys,
+                partition pruning and result caching. I also build Python and LangChain pipelines that turn
+                unstructured candidate data into clean, structured records, and automate operations with
+                React.js/SPFx, Power Apps, Power Automate and Azure.
+              </p>
+              <p class="experience-text">
+                Before that, I led data migration into Snowflake and built CI/CD and cloud deployments at Hipster Inc.
+                I enjoy making data reliable, fast and easy to use.
+              </p>
             </div>
+            <div class="button-wrapper">
+              <a href="assets/resume/resume.pdf" target="_blank" class="curved-button">View Resume</a>
+            </div>
+          </div>
         </div>
       </section>
-      
+
+      <!-- Experience -->
       <section class="experience">
         <div class="container">
           <h2 class="h2" id="experience">Experience</h2>
           <div class="experience-boxes">
+
             <div class="experience-box">
               <div class="experience-textbox">
-                <h3 class="h3">Linux Admin L1 (Global Xperts)</h3>
-                <h3 style="color: #facc15;">March 2025 – Present, Noida</h3>
-                <ul class="work-text" style="list-style: disc; padding-left: 20px;">
-                  <li>Managed user accounts, permissions, and home directories.</li>
-                  <li>Resolved OS issues based on real-time monitoring alerts.</li>
-                  <li>Automated user creation, log analysis, and disk usage with Python scripts.</li>
-                  <li>Handled disk space management via LVM, file systems, RPM & YUM on RHEL.</li>
-                  <li>Worked on ServiceNow: incidents, changes, and service requests.</li>
+                <h3 class="h3">Software Engineer (Varite Inc)</h3>
+                <h3 class="job-meta">Aug 2025 – Present, Gurgaon</h3>
+                <ul class="work-text">
+                  <li>Designed and implemented scalable Snowflake data models supporting analytics for 5+ business teams, reducing dashboard query latency by 35%.</li>
+                  <li>Optimized Snowflake query performance with micro-partition pruning analysis, clustering keys and result caching, reducing compute costs by 20%.</li>
+                  <li>Developed and maintained Apache Airflow DAGs to orchestrate dbt models and macros for automated, dependency-driven data transformations.</li>
+                  <li>Built a Sigma-based data application for hiring and recruitment data, using writeback and custom form validations to eliminate duplicate candidate entries and improve data quality.</li>
+                  <li>Built Python and LangChain pipelines that extract structured candidate data from VMS portals via APIs, and automated SQL Server workflows and Power BI reporting.</li>
+                  <li>Developed and deployed React.js/SPFx applications on SharePoint, and built Power Apps and Power Automate workflows, using Azure for API integrations.</li>
+                </ul>
+                <ul class="tech-tags">
+                  <li>Snowflake</li><li>dbt</li><li>Airflow</li><li>Sigma</li><li>Python</li><li>LangChain</li><li>SQL Server</li><li>Power BI</li><li>SPFx</li><li>Azure</li>
                 </ul>
               </div>
             </div>
+
+            <div class="experience-box">
+              <div class="experience-textbox">
+                <h3 class="h3">L1 Engineer (Global Xperts)</h3>
+                <h3 class="job-meta">Mar 2025 – Aug 2025, Noida</h3>
+                <ul class="work-text">
+                  <li>Managed Linux systems (LVM, file systems, RPM/YUM packages) and user accounts.</li>
+                  <li>Automated routine tasks such as user creation, log analysis and disk usage checks with Python.</li>
+                  <li>Resolved incidents, changes and service requests in ServiceNow.</li>
+                </ul>
+                <ul class="tech-tags">
+                  <li>Linux (RHEL)</li><li>Python</li><li>ServiceNow</li>
+                </ul>
+              </div>
+            </div>
+
             <div class="experience-box">
               <div class="experience-textbox">
                 <h3 class="h3">Software Developer (Hipster Inc.)</h3>
-                <h3 style="color: #facc15;">July 2024 – Feb 2025, Lucknow</h3>
-                <ul class="work-text" style="list-style: disc; padding-left: 20px;">
-                  <li>Worked on Stitched Customs & Common-Suits projects using Python, MySQL, MongoDB, and Laravel.</li>
-                  <li>Set up CI/CD pipelines with GitHub Actions & Jenkins.</li>
-                  <li>Containerized services with Docker & managed Kubernetes deployments.</li>
-                  <li>Built communication system (Twilio, Zoom API, Okta SSO) for Educatech LMS.</li>
-                  <li>Enhanced chat with Pusher, optimized backend using Redis for Natureland Spa.</li>
-                  <li>Handled AWS deployments and backend scalability automation.</li>
+                <h3 class="job-meta">July 2024 – Feb 2025, Lucknow</h3>
+                <ul class="work-text">
+                  <li>Led data migration and ingestion pipelines from heterogeneous sources into Snowflake, with secure role-based access control (RBAC) across multiple client projects.</li>
+                  <li>Optimized Python/Laravel backends on MySQL and MongoDB; built CI/CD pipelines with GitHub Actions and Jenkins, deploying with Docker and Kubernetes on AWS.</li>
+                  <li>Developed third-party integrations (Twilio, Zoom, Okta), payment and order APIs, and real-time features with Pusher and Redis.</li>
+                </ul>
+                <ul class="tech-tags">
+                  <li>Snowflake</li><li>Python</li><li>Laravel</li><li>MySQL</li><li>MongoDB</li><li>Docker</li><li>Kubernetes</li><li>AWS</li><li>Redis</li>
                 </ul>
               </div>
             </div>
+
           </div>
         </div>
       </section>
 
       <!-- Education -->
-
-     <section class="experience">
+      <section class="experience">
+        <div class="container">
           <h2 class="h2" id="education">Education</h2>
-            <div class="experience-box">
-              <div class="experience-textbox">
-                <div>
-                   <ul class="education-list">
-                    <li>
-                      <h3>B.Tech in Electronics and Communication Engineering</h3>
-                      <p><strong>Bharati Vidyapeeth College of Engineering</strong> | 2020 – 2024</p>
-                      <p>CGPA: 8.02</p>
-                    </li>  
-                  </ul>
-                </div>
-              </div>
+          <div class="experience-box">
+            <div class="experience-textbox">
+              <ul class="education-list">
+                <li>
+                  <h3>B.Tech in Electronics and Communication Engineering</h3>
+                  <p><strong>Bharati Vidyapeeth College of Engineering, Pune</strong> | Nov 2020 – June 2024</p>
+                  <p>CGPA: 8.02</p>
+                </li>
+              </ul>
             </div>
+          </div>
         </div>
       </section>
 
-    <section class="experience">
-      <h2 class="h2" id="projects">Projects</h2>
-        <div class="projects-section">
-          
-          <div class="project-card">
-            <img src="assets/images/projects/uber.png" alt="Uber Data Analysis" class="project-image">
-            <div class="project-info">
-              <h3>Uber's Data Analysis</h3>
-              <p>Predicted Uber prices using Random Forest after analyzing and simplifying a large Kaggle dataset.</p>
-              <a href="https://github.com/GeeSha05/Uber-Data-Analysis" class="project-button" target="_blank">View</a>
-            </div>
-          </div>
+      <!-- Projects -->
+      <section class="experience">
+        <div class="container">
+          <h2 class="h2" id="projects">Projects</h2>
+          <div class="projects-section">
 
-          <div class="project-card">
-            <img src="assets/images/projects/stock.png" alt="Project 2" class="project-image">
-            <div class="project-info">
-              <h3>Stock Market Prediction</h3>
-              <p>Developed a hybrid LSTM model using sentiment and historical data (RMSE: 19.66).</p>
-              <a href="https://github.com/GeeSha05/stock-market-prediction" class="project-button" target="_blank">View</a>
+            <div class="project-card">
+              <img src="assets/images/projects/stock.png" alt="Stock Market Prediction" class="project-image">
+              <div class="project-info">
+                <h3>Stock Market Prediction</h3>
+                <p>Built a data pipeline combining Yahoo Finance prices with news sentiment (NLTK VADER) and trained a stacked LSTM (test loss 0.0018, RMSE 19.66).</p>
+                <a href="https://github.com/GeeSha05/stock-market-prediction" class="project-button" target="_blank" rel="noopener">View</a>
+              </div>
             </div>
-          </div>
 
-          <div class="project-card">
-            <img src="assets/images/projects/diabetes.png" alt="Project 3" class="project-image">
-            <div class="project-info">
-              <h3>Diabetes Prediction Model</h3>
-              <p>Predicted diabetes risk using ML with advanced preprocessing and feature engineering.</p>
-              <a href="https://github.com/GeeSha05/diabetes-prediction-master" class="project-button" target="_blank">View</a>
+            <div class="project-card">
+              <img src="assets/images/projects/diabetes.png" alt="Diabetes Prediction Model" class="project-image">
+              <div class="project-info">
+                <h3>Diabetes Prediction Model</h3>
+                <p>Predicted diabetes risk with multiple ML algorithms, after cleaning the data and handling missing values, outliers and feature scaling.</p>
+                <a href="https://github.com/GeeSha05/diabetes-prediction-master" class="project-button" target="_blank" rel="noopener">View</a>
+              </div>
             </div>
-          </div>
-          <div class="project-card">
-            <img src="assets/images/projects/django.png" alt="Project 3" class="project-image">
-            <div class="project-info">
-              <h3>Django Blog Application</h3>
-              <p>Built a full-featured blog with user auth, post creation, real-time like/unlike, and search.</p>
-              <a href="https://github.com/GeeSha05/Django-Blog-Website" class="project-button" target="_blank">View</a>
-            </div>
-          </div>
 
+            <div class="project-card">
+              <img src="assets/images/projects/uber.png" alt="Uber Data Analysis" class="project-image">
+              <div class="project-info">
+                <h3>Uber's Data Analysis</h3>
+                <p>Predicted Uber prices using Random Forest after analyzing and simplifying a large Kaggle dataset.</p>
+                <a href="https://github.com/GeeSha05/Uber-Data-Analysis" class="project-button" target="_blank" rel="noopener">View</a>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <img src="assets/images/projects/django.png" alt="Django Blog Application" class="project-image">
+              <div class="project-info">
+                <h3>Django Blog Application</h3>
+                <p>Built a full-featured blog with user auth, post creation, real-time like/unlike, and search.</p>
+                <a href="https://github.com/GeeSha05/Django-Blog-Website" class="project-button" target="_blank" rel="noopener">View</a>
+              </div>
+            </div>
+
+          </div>
         </div>
-  </section>
+      </section>
 
-
-
-      <!-- Update skills-img src, alt  and title attributes I have added some other logos in assets/images/skill for your convenience feel free to pick one if required  -->
-
+      <!-- Skills -->
       <section class="skills">
         <div class="container">
           <h2 class="h2" id="skills">Skills</h2>
-          <div class="skills-imgs">
-                <img src="https://img.icons8.com/color/48/python.png" alt="Python" title="Python"/>
-                <img src="https://img.icons8.com/color/48/javascript.png" alt="JavaScript" title="JavaScript"/>
-                <img src="https://img.icons8.com/officel/48/php-logo.png" alt="PHP" title="PHP"/>
-                <img src="https://img.icons8.com/color/48/html-5--v1.png" alt="HTML" title="HTML"/>
-                <img src="https://img.icons8.com/color/48/css3.png" alt="CSS" title="CSS"/>
-                <img src="https://img.icons8.com/color/48/c-plus-plus-logo.png" alt="C++" title="C++"/>
-                
-                <!-- Databases -->
-                <img src="https://img.icons8.com/ios-filled/50/4a90e2/sql.png" alt="SQL" title="SQL"/>
-                <img src="https://img.icons8.com/color/48/microsoft-sql-server.png" alt="SQL Server" title="SQL Server"/>
-                <img src="https://img.icons8.com/color/48/mongodb.png" alt="MongoDB" title="MongoDB"/>
+          <div class="skill-groups">
 
-                <!-- Tools -->
-                <img src="https://img.icons8.com/color/48/linux.png" alt="Linux" title="Linux"/>
-                <img src="https://img.icons8.com/officel/48/react.png" alt="React.js" title="React.js"/>
-                <img src="https://img.icons8.com/color/48/vue-js.png" alt="Vue.js" title="Vue.js"/>
-                <img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" alt="MS Excel" title="MS Excel"/>
-                <img src="https://img.icons8.com/color/48/visual-studio-code-2019.png" alt="VSCode" title="VSCode"/>
-                <img src="https://img.icons8.com/color/48/git.png" alt="Git" title="Git"/>
-                <img src="assets/images/skills/github.png" alt="GitHub" title="GitHub" height="48"/>
-                <img src="assets/images/skills/jupyter.png" alt="Jupyter Notebook" title="Jupyter Notebook" height="48"/>
-                <img src="https://www.vectorlogo.zone/logos/kaggle/kaggle-icon.svg" alt="Kaggle" title="Kaggle" height="48"/>
-                <img src="https://img.icons8.com/color/48/tableau-software.png" alt="Tableau" title="Tableau"/>
-                <img src="https://img.icons8.com/color/48/amazon-web-services.png" alt="AWS S3" title="AWS S3"/>
+            <div class="skill-group">
+              <h3>Data Engineering</h3>
+              <ul class="tech-tags">
+                <li>Snowflake</li><li>dbt</li><li>Apache Airflow</li><li>Sigma</li><li>ETL/ELT</li><li>Data Modeling</li><li>Query Optimization</li><li>RBAC</li>
+              </ul>
+            </div>
 
-                <!-- Frameworks & Libraries -->
-                <img src="https://img.icons8.com/ios-filled/50/ea4335/laravel.png" alt="Laravel" title="Laravel"/>
-                <img src="https://img.icons8.com/ios/50/22c55e/django.png" alt="Django" title="Django"/>
-                <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/NumPy_logo_2020.svg" alt="NumPy" title="NumPy" height="48"/>
-                <img src="https://pandas.pydata.org/static/img/pandas_mark.svg" alt="Pandas" title="Pandas" height="48"/>
-            </figure>
+            <div class="skill-group">
+              <h3>Languages</h3>
+              <ul class="tech-tags">
+                <li>Python</li><li>SQL</li><li>TypeScript</li><li>JavaScript</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Databases</h3>
+              <ul class="tech-tags">
+                <li>Snowflake</li><li>MS SQL Server</li><li>MySQL</li><li>MongoDB</li><li>Redis</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Cloud &amp; DevOps</h3>
+              <ul class="tech-tags">
+                <li>AWS (S3)</li><li>Azure</li><li>Docker</li><li>Kubernetes</li><li>GitHub Actions</li><li>Jenkins</li><li>Git</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Analytics &amp; BI</h3>
+              <ul class="tech-tags">
+                <li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>Power BI</li><li>Tableau</li><li>Power Automate</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Other</h3>
+              <ul class="tech-tags">
+                <li>LangChain</li><li>LangGraph</li><li>React.js</li><li>SPFx</li><li>Power Apps</li><li>Laravel</li><li>Claude Code</li>
+              </ul>
+            </div>
+
           </div>
+          <p class="achievement">🏅 Gold Badges in Python and SQL on HackerRank</p>
         </div>
       </section>
 
+      <!-- Contact -->
       <section class="contact">
         <div class="container">
           <h2 class="h2" id="contact">Contact</h2>
@@ -295,7 +323,7 @@
               <button type="submit" class="btn btn-cta">Send</button>
             </form>
             <div class="image-container">
-              <img src="assets/images/contact-pic.jpeg" alt="Contact Image" />
+              <img src="assets/images/contact-pic.jpeg" alt="Geetika Shaaran" />
             </div>
           </div>
         </div>
@@ -305,31 +333,16 @@
     <footer class="footer">
       <div class="container">
         <div class="footer-content">
-          <!-- Update href and src attributes -->
           <nav>
             <ol class="footer-links">
               <li class="footer-link">
                 <a title="GitHub" href="https://github.com/GeeSha05" target="_blank" rel="noopener"
-                  ><img
-                    loading="lazy"
-                    src="assets/images/social-links/github.svg"
-                    alt="GitHub"
+                  ><img loading="lazy" src="assets/images/social-links/github.svg" alt="GitHub"
                 /></a>
               </li>
-              <!-- <li class="footer-link">
-                <a title="Codepen" href="https://github.com/GeeSha05" target="_blank" rel="noopener"
-                  ><img
-                    loading="lazy"
-                    src="assets/images/social-links/codepen.svg"
-                    alt="Codepen"
-                /></a>
-              </li> -->
               <li class="footer-link">
-                <a title="Linkedin" href="https://www.linkedin.com/in/geetika-shaaran-846a9a207/" target="_blank" rel="noopener"
-                  ><img
-                    loading="lazy"
-                    src="assets/images/social-links/linkedin.svg"
-                    alt="Linkedin"
+                <a title="LinkedIn" href="https://www.linkedin.com/in/geetika-shaaran-846a9a207/" target="_blank" rel="noopener"
+                  ><img loading="lazy" src="assets/images/social-links/linkedin.svg" alt="LinkedIn"
                 /></a>
               </li>
             </ol>
