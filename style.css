@@ -1567,27 +1567,10 @@ body.dark .project-card {
   margin-block-end: 0.5rem;
 }
 
-.skill-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-inline-size: 48px;
-  block-size: 48px;
-  padding-inline: 0.75rem;
-  border-radius: 10px;
-  font-size: 1rem;
-  font-weight: 800;
-  white-space: nowrap;
-}
-
-body.dark .skill-badge {
-  background-color: #30302d;
-  color: #facc15;
-}
-
-body.light .skill-badge {
-  background-color: #fef3c7;
-  color: #000;
+/* Sigma logo: white text on dark theme, dark text on light theme */
+body.dark .logo-on-light,
+body.light .logo-on-dark {
+  display: none;
 }
 
 .achievement {
