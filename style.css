@@ -1578,3 +1578,51 @@ body.light .logo-on-dark {
   margin-block-start: var(--gutter-large);
   color: var(--sub);
 }
+
+/* Skill names under logos */
+.skills-imgs {
+  gap: var(--gutter-large) var(--gutter-medium);
+  align-items: flex-start;
+}
+
+.skill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  inline-size: 104px;
+  text-align: center;
+}
+
+.skill img {
+  block-size: 48px;
+  inline-size: auto;
+  max-inline-size: 104px;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.skill:hover img {
+  transform: translateY(-4px);
+}
+
+.skill figcaption {
+  font-family: "Mona Sans", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  color: var(--sub);
+}
+
+@media (max-width: 675px) {
+  .skills-imgs {
+    gap: var(--gutter-small) var(--gutter-micro);
+  }
+  .skill {
+    inline-size: 88px;
+  }
+  .skill figcaption {
+    font-size: 0.85rem;
+  }
+}
